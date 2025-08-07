@@ -1,13 +1,15 @@
-# Dimension
+# Dimension Clone
 
-> A modern developer platform reimagining the software development experience.
+> A modern developer platform redefining the software development experience.
 
 ## 🚀 Overview
 
-Dimension aims to bring back the magic in building software by solving problems like:
-- Context switching between tools
-- Disconnected workflows
-- Lack of seamless collaboration
+Dimension aims to bring back the joy in building software by solving key developer pain points:
+- Constant context switching between tools
+- Disconnected workflows across teams
+- Lack of seamless collaboration within projects
+
+This is a frontend clone of the landing page built for learning purposes and showcasing modern UI/UX and frontend development skills.
 
 ## 🛠️ Tech Stack
 
@@ -17,24 +19,19 @@ Dimension aims to bring back the magic in building software by solving problems 
 
 ## 📦 Getting Started
 
-1. **Clone the repository**
+Follow the steps below to set up the project locally:
 
+### 1. Clone the repository
 
-git clone https://github.com/Jaygautam04/DimensionLandingPage.git
-
-
-
+```bash
+git clone https://github.com/chanchalteotia/DimensionLandingPage.git
 cd dimension
 
-Install dependencies
-
-
-
 npm install
-Run the development server
-
-
 npm run dev
+ Made by Chanchal Teotia
+"Consistency and curiosity are the keys to mastering development."
+
+ 
 
 
-MADE BY JAY
